@@ -25,7 +25,7 @@ Install the database I recommend using Mariadb:
 sudo apt install mysql-server
 ```
 
-After you finished this steps its time to setup a user if using Mariadb just fowllow this steps:
+After you finished this steps its time to setup a user if using MySQL-Server just fowllow this steps:
 
 ```
 sudo mysql -u root
