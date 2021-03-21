@@ -62,6 +62,6 @@ It’s crucial to refresh the privileges once new ones have been awarded with th
 ### Implementing the login system
 Download the login system from <a href="https://github.com/MatBayern/PHP-Login-Page/releases">here</a>. Then unzip the files in the root dictionary of your webserver in Apache `/var/www/html`. Then open <br>`http://yourdomain.example/install` and put in your credentails of your just created user and hit the install button. Then you have to create an admin account. After you created the admin account delete the install folder with:
 ```
-sudo rm -r install
+sudo rm -r /var/www/html/install
 ```
 
