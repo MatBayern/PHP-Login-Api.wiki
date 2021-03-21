@@ -1,4 +1,4 @@
-# Welcome to the Protein-Counter wiki!
+# Welcome to the PHP-Login-Api wiki!
 Welcome to the wiki Page. Here i will show you how to install to implemt this application on your Webserver.
 ## Requirements :page_with_curl:
 - Webserver
