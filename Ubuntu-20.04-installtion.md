@@ -11,7 +11,7 @@ After that install apache2:
 sudo apt install apache2
 ```
 
-Install the database I recommend using Mariadb:
+Install the database I recommend using MySQL-server:
 
 ```
 sudo apt install mysql-server
