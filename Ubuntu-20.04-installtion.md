@@ -2,7 +2,7 @@
 At first install PHP:
 <br>
 ```
-sudo apt install php php-mysql php-xml
+sudo apt install php php-mysql
 ```
 
 After that install apache2:
